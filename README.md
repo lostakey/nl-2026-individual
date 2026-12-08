@@ -20,8 +20,8 @@ Ada, Clojure, D, Elixir, Erlang, F#, Groovy, Haskell, Julia, Kotlin, Lua, Nim, O
 |---|--------|------|-------|
 | 1 | Однополосный мост | Ada | `1_threads/task_1_ada/` |
 | 2 | Конвейер сортировки посылок | Rust | `1_threads/task_2_rust/` |
-| 3 | Банк с параллельными переводами | Nim | `1_threads/task_3_nim/` |
-| 4 | Параллельная отрисовка множества Мандельброта | D | `1_threads/task_4_d/` |
+| 3 | Гонка решателей головоломки | Nim | `1_threads/task_3_nim/` |
+| 4 | Доска Гальтона | D | `1_threads/task_4_d/` |
 
 ## Тема 2. Алгоритмические задачи
 
@@ -31,7 +31,7 @@ Ada, Clojure, D, Elixir, Erlang, F#, Groovy, Haskell, Julia, Kotlin, Lua, Nim, O
 |---|--------|------|-------|
 | 1 | Игра с вычитанием: выигрышные первые ходы (рекурсия) | Prolog | `2_algorithms/task_1_prolog/` |
 | 2 | Равновесие конструкции из грузов и рычагов (рекурсия) | Haskell | `2_algorithms/task_2_haskell/` |
-| 3 | Слияние интервалов расписания | Scala | `2_algorithms/task_3_scala/` |
+| 3 | Пятницы 13-го | Scala | `2_algorithms/task_3_scala/` |
 | 4 | Максимум в скользящем окне | OCaml | `2_algorithms/task_4_ocaml/` |
 
 ## Тема 3. Ввод/вывод в консоль и файл
@@ -40,10 +40,10 @@ Ada, Clojure, D, Elixir, Erlang, F#, Groovy, Haskell, Julia, Kotlin, Lua, Nim, O
 
 | № | Задача | Язык | Папка |
 |---|--------|------|-------|
-| 1 | Пакетное переименование файлов с отменой | Perl | `3_io/task_1_perl/` |
+| 1 | Проверка хайку по слогам | Perl | `3_io/task_1_perl/` |
 | 2 | Виселица с таблицей рекордов | Julia | `3_io/task_2_julia/` |
-| 3 | Поиск дубликатов файлов | Groovy | `3_io/task_3_groovy/` |
-| 4 | Шестнадцатеричный дамп файла | Zig | `3_io/task_4_zig/` |
+| 3 | Мини-оболочка с виртуальной файловой системой | Groovy | `3_io/task_3_groovy/` |
+| 4 | Серии нулевых байтов в двоичном файле | Zig | `3_io/task_4_zig/` |
 
 ## Тема 4. Клиент-серверное взаимодействие
 
@@ -51,9 +51,9 @@ Ada, Clojure, D, Elixir, Erlang, F#, Groovy, Haskell, Julia, Kotlin, Lua, Nim, O
 
 | № | Задача | Язык | Папка |
 |---|--------|------|-------|
-| 1 | Сервер аукциона | Elixir | `4_client_server/task_1_elixir/` |
-| 2 | Сервер викторины | Ruby | `4_client_server/task_2_ruby/` |
-| 3 | Сервер бронирования мест | Erlang | `4_client_server/task_3_erlang/` |
+| 1 | Игра «Горячая картошка» | Elixir | `4_client_server/task_1_elixir/` |
+| 2 | Сервер уникальных идентификаторов | Ruby | `4_client_server/task_2_ruby/` |
+| 3 | Сервер присутствия (кто онлайн) | Erlang | `4_client_server/task_3_erlang/` |
 | 4 | TCP-прокси со статистикой трафика | Kotlin | `4_client_server/task_4_kotlin/` |
 
 ## Тема 5. Конвертация данных из одного формата в другой
@@ -63,6 +63,6 @@ Ada, Clojure, D, Elixir, Erlang, F#, Groovy, Haskell, Julia, Kotlin, Lua, Nim, O
 | № | Задача | Язык | Папка |
 |---|--------|------|-------|
 | 1 | Простой XML в EDN | Clojure | `5_convert/task_1_clojure/` |
-| 2 | Календарь iCalendar в CSV | F# | `5_convert/task_2_fsharp/` |
-| 3 | CSV в SQL-скрипт | Lua | `5_convert/task_3_lua/` |
-| 4 | Субтитры SRT в WebVTT | Swift | `5_convert/task_4_swift/` |
+| 2 | Пересечения событий календаря в JSON | F# | `5_convert/task_2_fsharp/` |
+| 3 | Мелодия в нотации ABC в таблицу частот | Lua | `5_convert/task_3_lua/` |
+| 4 | Выражения cron в описание на русском | Swift | `5_convert/task_4_swift/` |
