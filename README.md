@@ -6,7 +6,7 @@
 ## Структура репозитория
 
 Постановка каждой задачи лежит в `<папка темы>/task_<номер>_<язык>/README.md`.
-Код и видео-презентация к задаче добавляются в ту же папку позже.
+Код к задаче добавляется в ту же папку позже. Видео-презентации загружаются на Google Drive, ссылка на видео для каждого задания указывается в его `README.md`.
 
 ## Языки
 
@@ -18,10 +18,10 @@ Ada, Clojure, D, Elixir, Erlang, F#, Groovy, Haskell, Julia, Kotlin, Lua, Nim, O
 
 | № | Задача | Язык | Папка |
 |---|--------|------|-------|
-| 1 | Читатели–писатели на защищённом объекте | Ada | `1_threads/task_1_ada/` |
-| 2 | Пул потоков для поиска простых чисел | Rust | `1_threads/task_2_rust/` |
-| 3 | Обедающие философы без взаимной блокировки | Nim | `1_threads/task_3_nim/` |
-| 4 | Параллельный подсчёт частоты слов (Map-Reduce) | D | `1_threads/task_4_d/` |
+| 1 | Однополосный мост | Ada | `1_threads/task_1_ada/` |
+| 2 | Конвейер сортировки посылок | Rust | `1_threads/task_2_rust/` |
+| 3 | Банк с параллельными переводами | Nim | `1_threads/task_3_nim/` |
+| 4 | Параллельная отрисовка множества Мандельброта | D | `1_threads/task_4_d/` |
 
 ## Тема 2. Алгоритмические задачи
 
@@ -29,10 +29,10 @@ Ada, Clojure, D, Elixir, Erlang, F#, Groovy, Haskell, Julia, Kotlin, Lua, Nim, O
 
 | № | Задача | Язык | Папка |
 |---|--------|------|-------|
-| 1 | Судоку 4×4: перебор с возвратом (рекурсия) | Prolog | `2_algorithms/task_1_prolog/` |
-| 2 | Подмножества с заданной суммой (рекурсия) | Haskell | `2_algorithms/task_2_haskell/` |
-| 3 | Кратчайшие пути по алгоритму Дейкстры | Scala | `2_algorithms/task_3_scala/` |
-| 4 | Наибольшая общая подпоследовательность (динамическое программирование) | OCaml | `2_algorithms/task_4_ocaml/` |
+| 1 | Игра с вычитанием: выигрышные первые ходы (рекурсия) | Prolog | `2_algorithms/task_1_prolog/` |
+| 2 | Равновесие конструкции из грузов и рычагов (рекурсия) | Haskell | `2_algorithms/task_2_haskell/` |
+| 3 | Слияние интервалов расписания | Scala | `2_algorithms/task_3_scala/` |
+| 4 | Максимум в скользящем окне | OCaml | `2_algorithms/task_4_ocaml/` |
 
 ## Тема 3. Ввод/вывод в консоль и файл
 
@@ -40,10 +40,10 @@ Ada, Clojure, D, Elixir, Erlang, F#, Groovy, Haskell, Julia, Kotlin, Lua, Nim, O
 
 | № | Задача | Язык | Папка |
 |---|--------|------|-------|
-| 1 | Анализатор лог-файла веб-сервера | Perl | `3_io/task_1_perl/` |
-| 2 | Статистика числовых данных из CSV | Julia | `3_io/task_2_julia/` |
-| 3 | Консольный менеджер задач с приоритетами и сроками | Groovy | `3_io/task_3_groovy/` |
-| 4 | Утилита подсчёта строк, слов и байтов (аналог wc) | Zig | `3_io/task_4_zig/` |
+| 1 | Пакетное переименование файлов с отменой | Perl | `3_io/task_1_perl/` |
+| 2 | Виселица с таблицей рекордов | Julia | `3_io/task_2_julia/` |
+| 3 | Поиск дубликатов файлов | Groovy | `3_io/task_3_groovy/` |
+| 4 | Шестнадцатеричный дамп файла | Zig | `3_io/task_4_zig/` |
 
 ## Тема 4. Клиент-серверное взаимодействие
 
@@ -51,10 +51,10 @@ Ada, Clojure, D, Elixir, Erlang, F#, Groovy, Haskell, Julia, Kotlin, Lua, Nim, O
 
 | № | Задача | Язык | Папка |
 |---|--------|------|-------|
-| 1 | Сервер публикации и подписки по темам | Elixir | `4_client_server/task_1_elixir/` |
-| 2 | Многопользовательский чат | Ruby | `4_client_server/task_2_ruby/` |
-| 3 | Сервер ключ–значение (SET/GET/DEL) | Erlang | `4_client_server/task_3_erlang/` |
-| 4 | Мини-HTTP-сервер для статических файлов | Kotlin | `4_client_server/task_4_kotlin/` |
+| 1 | Сервер аукциона | Elixir | `4_client_server/task_1_elixir/` |
+| 2 | Сервер викторины | Ruby | `4_client_server/task_2_ruby/` |
+| 3 | Сервер бронирования мест | Erlang | `4_client_server/task_3_erlang/` |
+| 4 | TCP-прокси со статистикой трафика | Kotlin | `4_client_server/task_4_kotlin/` |
 
 ## Тема 5. Конвертация данных из одного формата в другой
 
@@ -63,6 +63,6 @@ Ada, Clojure, D, Elixir, Erlang, F#, Groovy, Haskell, Julia, Kotlin, Lua, Nim, O
 | № | Задача | Язык | Папка |
 |---|--------|------|-------|
 | 1 | Простой XML в EDN | Clojure | `5_convert/task_1_clojure/` |
-| 2 | TOML (подмножество) в JSON | F# | `5_convert/task_2_fsharp/` |
-| 3 | CSV в JSON | Lua | `5_convert/task_3_lua/` |
-| 4 | Markdown в HTML | Swift | `5_convert/task_4_swift/` |
+| 2 | Календарь iCalendar в CSV | F# | `5_convert/task_2_fsharp/` |
+| 3 | CSV в SQL-скрипт | Lua | `5_convert/task_3_lua/` |
+| 4 | Субтитры SRT в WebVTT | Swift | `5_convert/task_4_swift/` |
